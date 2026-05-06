@@ -1,0 +1,159 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.light {
+    background: #ffffff;
+    color: #000000;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 80vh;
+}
+
+.dark {
+    background: #1a1a2e;
+    color: #e0e0e0;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 80vh;
+}
+
+.dark h2 {
+    color: #a78bfa;
+}
+
+.dark p {
+    color: #ccc;
+}
+
+.dark hr {
+    border-color: #333;
+}
+
+.dark .feedback {
+    background: #2a2a3e;
+    border-color: #444;
+    color: #ccc;
+}
+
+.dark .option {
+    background: #2a2a3e;
+    color: #e0e0e0;
+    border-color: #444;
+}
+
+.dark .option:hover:not(:disabled) {
+    background: #3a3a5e;
+}
+
+button {
+    padding: 8px 16px;
+    margin: 6px 4px;
+    cursor: pointer;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+button:disabled {
+    background: #ccc;
+    cursor: default;
+}
+
+.toggle-btn {
+    background: #333;
+    color: #fff;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+
+.toggle-btn:hover {
+    background: #555;
+}
+
+.cat-btn {
+    background: #eee;
+    color: #333;
+    border: 2px solid #ccc;
+    font-size: 13px;
+    padding: 6px 14px;
+}
+
+.cat-btn:hover {
+    background: #ddd;
+}
+
+.cat-btn.active {
+    background: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+}
+
+.dark .cat-btn {
+    background: #2a2a3e;
+    color: #ccc;
+    border-color: #444;
+}
+
+.dark .cat-btn.active {
+    background: #7c3aed;
+    border-color: #7c3aed;
+    color: white;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #eee;
+    color: #000;
+    margin: 6px 0;
+}
+
+.option:hover:not(:disabled) {
+    background: #ddd;
+}
+
+.option.correct {
+    background: #c8f5c8;
+    border: 1px solid green;
+    color: #000;
+}
+
+.option.wrong {
+    background: #f5c8c8;
+    border: 1px solid red;
+    color: #000;
+}
+
+.feedback {
+    background: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.timer {
+    font-size: 13px;
+    color: #555;
+}
+
+.timer.red {
+    color: red;
+    font-weight: bold;
+}
+
+hr {
+    margin: 20px 0;
+}
